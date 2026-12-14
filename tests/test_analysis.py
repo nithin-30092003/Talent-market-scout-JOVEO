@@ -22,6 +22,8 @@ def test_employer_legal_suffixes_merged():
     from services.data_cleaner import canonical_employer
     assert canonical_employer("Oracle Corporation") == canonical_employer("Oracle") == "Oracle"
     assert canonical_employer("Acme Pvt. Ltd.") == "Acme"
+    assert canonical_employer("BSR & Co. LLP") == "BSR & Co"             # 'Co' mid-name is kept
+    assert canonical_employer("Coca-Cola Company") == "Coca-Cola Company"
     d = ma.demand_stats([P(id="1", employer="Oracle"), P(id="2", employer="Oracle Corporation")])
     assert d["distinct_employers"] == 1
 

@@ -14,7 +14,8 @@ def _stems(text: str | None) -> set[str]:
     return {w[:6] for w in _norm(text).split() if w not in _STOP and len(w) > 1}
 
 
-_LEGAL_SUFFIX = re.compile(r"\b(corporation|corp|incorporated|inc|llc|ltd|limited|plc|pvt|private|co|company|gmbh)\b\.?",
+# Only strip legal-entity words at the END of the name, so "BSR & Co. LLP" keeps "BSR & Co".
+_LEGAL_SUFFIX = re.compile(r"[\s,.]+(corporation|corp|incorporated|inc|llc|llp|ltd|limited|plc|pvt|private|gmbh)\.?$",
                            re.IGNORECASE)
 
 
@@ -22,7 +23,10 @@ def canonical_employer(name: str | None) -> str | None:
     """'Oracle Corporation' and 'Oracle' are the same employer for counting purposes."""
     if not name:
         return None
-    cleaned = re.sub(r"[\s,.]+", " ", _LEGAL_SUFFIX.sub("", name)).strip()
+    cleaned = name.strip()
+    while (stripped := _LEGAL_SUFFIX.sub("", cleaned)) != cleaned:   # "Acme Pvt. Ltd." -> "Acme"
+        cleaned = stripped
+    cleaned = cleaned.rstrip(" ,.&")
     return cleaned or name.strip()
 
 

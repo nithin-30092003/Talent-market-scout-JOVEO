@@ -32,4 +32,8 @@ def structured(schema):
 
 
 def tool_model(tools):
-    return get_chat_model().bind_tools(tools)
+    """Same resilience as structured(): retry on errors (e.g. 503 overloaded), then the fallback model."""
+    primary = get_chat_model().bind_tools(tools).with_retry(stop_after_attempt=2)
+    if settings.llm_fallback_model:
+        return primary.with_fallbacks([get_chat_model(settings.llm_fallback_model).bind_tools(tools)])
+    return primary
