@@ -6,6 +6,7 @@ import re
 from collections import Counter
 from datetime import datetime, timezone
 
+from services.data_cleaner import canonical_employer
 from services.salary_normalizer import ASSUMPTION, normalise_salary, percentile
 
 # ------------------------------------------------------------------ confidence
@@ -78,7 +79,7 @@ def _parse_date(s: str | None):
 def demand_stats(postings: list[dict], now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     ages = [(now - d).days for d in (_parse_date(p.get("created")) for p in postings) if d]
-    employers = Counter(p["employer"] for p in postings if p.get("employer"))
+    employers = Counter(canonical_employer(p["employer"]) for p in postings if p.get("employer"))
     titles = Counter(p["title"] for p in postings if p.get("title"))
     n = len(postings)
     top5 = employers.most_common(5)

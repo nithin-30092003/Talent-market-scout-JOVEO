@@ -1,0 +1,19 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas"
+  },
+  "thread_id": "3e654205-9d60-4726-81ce-464eee69d61d",
+  "pauses": [
+    {
+      "questions": [
+        "Which engineering discipline are you looking for (e.g., software, mechanical, civil, or electrical)?",
+        "Which specific city in Texas would you like to search in (e.g., Austin, Houston, Dallas), or should we search the entire state?"
+      ],
+      "answers": [
+        "Software engineering",
+        "Austin only"
+      ]
+    }
+  ]
+}

@@ -51,7 +51,8 @@ def normalise_posting(raw: dict, country: str) -> dict:
         "salary_is_predicted": predicted,
         "salary_currency": COUNTRY_CURRENCY.get(country),
         "created": raw.get("created"),
-        "url": raw.get("redirect_url"),
+        # Drop tracking params: Adzuna appends utm_source=<app_id>, which must not end up in shared briefs.
+        "url": (raw.get("redirect_url") or "").split("?")[0] or None,
         "contract_type": raw.get("contract_type"),
         "contract_time": raw.get("contract_time"),
         "category": (raw.get("category") or {}).get("label"),

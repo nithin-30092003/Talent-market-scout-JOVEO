@@ -1,0 +1,1754 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX, US",
+  "generated_at": "2026-12-14T07:39:15+00:00",
+  "summary": "The talent market for Software Engineers in Austin, TX, US shows active hiring activity, with 159 unique relevant postings analysed over the last 30 days across 87 distinct employers. Demand is recent, as 82 of 159 listings were posted in the last 7 days with a median posting age of 7 days. Pay transparency remains low, with only 33 of 159 postings disclosing compensation, reflecting a median advertised annual pay of USD 169,050.",
+  "demand": {
+    "relevant_postings": 159,
+    "with_posting_date": 159,
+    "posted_last_7_days": 82,
+    "posted_last_30_days": 159,
+    "median_age_days": 7,
+    "distinct_employers": 87,
+    "top_employers": [
+      {
+        "employer": "Elastic",
+        "postings": 12
+      },
+      {
+        "employer": "Oracle",
+        "postings": 12
+      },
+      {
+        "employer": "Amazon",
+        "postings": 9
+      },
+      {
+        "employer": "Oracle Corporation",
+        "postings": 8
+      },
+      {
+        "employer": "Charles Schwab",
+        "postings": 5
+      },
+      {
+        "employer": "IBM",
+        "postings": 4
+      },
+      {
+        "employer": "Emerson",
+        "postings": 4
+      },
+      {
+        "employer": "Visa",
+        "postings": 4
+      },
+      {
+        "employer": "Procore",
+        "postings": 3
+      },
+      {
+        "employer": "Q2 Software",
+        "postings": 3
+      }
+    ],
+    "top5_employer_share_pct": 28.9,
+    "top_titles": [
+      {
+        "title": "Software Engineer",
+        "postings": 11
+      },
+      {
+        "title": "Senior Software Engineer",
+        "postings": 9
+      },
+      {
+        "title": "Staff Software Engineer",
+        "postings": 8
+      },
+      {
+        "title": "Sr Software Engineer",
+        "postings": 4
+      },
+      {
+        "title": "Software Developer 2",
+        "postings": 4
+      }
+    ]
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "postings_with_disclosed_pay": 33,
+    "disclosure_rate_pct": 20.8,
+    "predicted_salaries_excluded": 126,
+    "periods_detected": {
+      "annual": 33
+    },
+    "assumption": "Salaries were annualised: values that look hourly x2080 h/yr (40h x 52w), monthly x12. Period is inferred from magnitude because Adzuna does not report it. Range midpoints are used per posting. Advertised pay is not the same as offered pay.",
+    "min": 110000,
+    "p25": 153000,
+    "median": 169050,
+    "p75": 175000,
+    "max": 520000,
+    "example_posting_ids": [
+      "5996272974",
+      "5996272946",
+      "5975947797",
+      "5994422570",
+      "5968756436"
+    ]
+  },
+  "skills": {
+    "postings_with_skills": 127,
+    "top_skills": [
+      {
+        "skill": "Artificial Intelligence",
+        "postings": 41,
+        "share_pct": 25.8
+      },
+      {
+        "skill": "Elasticsearch",
+        "postings": 12,
+        "share_pct": 7.5
+      },
+      {
+        "skill": "Oracle Cloud Infrastructure",
+        "postings": 10,
+        "share_pct": 6.3
+      },
+      {
+        "skill": "Cloud Computing",
+        "postings": 9,
+        "share_pct": 5.7
+      },
+      {
+        "skill": "C++",
+        "postings": 7,
+        "share_pct": 4.4
+      },
+      {
+        "skill": "Full-Stack Development",
+        "postings": 6,
+        "share_pct": 3.8
+      },
+      {
+        "skill": "Java",
+        "postings": 6,
+        "share_pct": 3.8
+      },
+      {
+        "skill": "SaaS",
+        "postings": 6,
+        "share_pct": 3.8
+      },
+      {
+        "skill": "Software Architecture",
+        "postings": 6,
+        "share_pct": 3.8
+      },
+      {
+        "skill": "Quality Assurance",
+        "postings": 6,
+        "share_pct": 3.8
+      },
+      {
+        "skill": "Cloud-Native Architecture",
+        "postings": 5,
+        "share_pct": 3.1
+      },
+      {
+        "skill": "Linux",
+        "postings": 5,
+        "share_pct": 3.1
+      },
+      {
+        "skill": "Python",
+        "postings": 5,
+        "share_pct": 3.1
+      },
+      {
+        "skill": "Automation",
+        "postings": 5,
+        "share_pct": 3.1
+      },
+      {
+        "skill": "C",
+        "postings": 4,
+        "share_pct": 2.5
+      }
+    ]
+  },
+  "insights": [
+    {
+      "statement": "Demand is spread across 87 distinct employers, with the top 5 holding 28.9% of total listings, led by Elastic (12) and Oracle (12).",
+      "confidence": "High",
+      "supporting_postings": 159,
+      "evidence": [
+        "F3: 87 distinct employers; top 5 hold 28.9% of postings: Elastic (12), Oracle (12), Amazon (9), Oracle Corporation (8), Charles Schwab (5)."
+      ]
+    },
+    {
+      "statement": "Only 33 of 159 postings (20.8%) disclose pay, revealing a median advertised annual salary of USD 169,050 and a middle 50% range of USD 153,000 to USD 175,000.",
+      "confidence": "High",
+      "supporting_postings": 33,
+      "evidence": [
+        "F4: 33 of 159 postings (20.8%) disclose pay.",
+        "F5: Advertised annual pay: median USD 169,050, middle 50% USD 153,000 to USD 175,000 (from 33 postings with disclosed pay)."
+      ]
+    },
+    {
+      "statement": "Artificial Intelligence is the most frequently requested technical skill, appearing in 41 of 159 postings (25.8%).",
+      "confidence": "High",
+      "supporting_postings": 41,
+      "evidence": [
+        "S1: Artificial Intelligence is requested in 41 of 159 postings (25.8%)."
+      ]
+    },
+    {
+      "statement": "Elasticsearch and Oracle Cloud Infrastructure are specified in 12 of 159 postings (7.5%) and 10 of 159 postings (6.3%) respectively.",
+      "confidence": "Medium",
+      "supporting_postings": 10,
+      "evidence": [
+        "S2: Elasticsearch is requested in 12 of 159 postings (7.5%).",
+        "S3: Oracle Cloud Infrastructure is requested in 10 of 159 postings (6.3%)."
+      ]
+    },
+    {
+      "statement": "Limited data suggests demand for Cloud Computing in 9 of 159 postings (5.7%) and C++ in 7 of 159 postings (4.4%).",
+      "confidence": "Low",
+      "supporting_postings": 7,
+      "evidence": [
+        "S4: Cloud Computing is requested in 9 of 159 postings (5.7%).",
+        "S5: C++ is requested in 7 of 159 postings (4.4%)."
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "annual",
+      "low": 153000.0,
+      "high": 175000.0,
+      "basis": "Middle 50% of 33 postings with disclosed pay (High confidence)."
+    },
+    "salary_band_note": null,
+    "top_skills": [
+      "Artificial Intelligence",
+      "Elasticsearch",
+      "Oracle Cloud Infrastructure",
+      "Cloud Computing",
+      "C++"
+    ],
+    "practical": [
+      "Disclose salary ranges in job ads to gain a competitive advantage, as only 33 of 159 current postings provide pay transparency.",
+      "Benchmark compensation around the median annual pay of USD 169,050 to attract qualified talent in the local market.",
+      "Highlight Artificial Intelligence exposure in job descriptions to align with key employer demand."
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "With 87 distinct employers competing and 82 of 159 postings published in the last 7 days, posting activity reflects strong recent demand, though postings measure demand rather than talent supply."
+  },
+  "limitations": [
+    "Adzuna returns only the first ~500 characters of each description, so skill counts are a lower bound.",
+    "Job postings measure employer demand, not the size of the talent pool.",
+    "Salaries are advertised ranges, not accepted offers.",
+    "Only 20.8% of postings disclose pay, so pay figures may not be representative."
+  ],
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Which engineering discipline are you looking for (e.g., software, mechanical, civil, or electrical)?",
+        "answer": "Software engineering"
+      },
+      {
+        "question": "Which specific city in Texas would you like to search in (e.g., Austin, Houston, Dallas), or should we search the entire state?",
+        "answer": "Austin only"
+      }
+    ],
+    "postings_fetched": 205,
+    "postings_analysed": 159,
+    "search_attempts": 1,
+    "queries": [
+      {
+        "attempt": 0,
+        "what": "Software Engineer",
+        "where": "Austin, TX",
+        "country": "us",
+        "max_days_old": 30,
+        "fetched": 100,
+        "error": null
+      },
+      {
+        "attempt": 0,
+        "what": "Software Developer",
+        "where": "Austin, TX",
+        "country": "us",
+        "max_days_old": 30,
+        "fetched": 50,
+        "error": null
+      },
+      {
+        "attempt": 0,
+        "what": "Software Development Engineer",
+        "where": "Austin, TX",
+        "country": "us",
+        "max_days_old": 30,
+        "fetched": 50,
+        "error": null
+      },
+      {
+        "attempt": 0,
+        "what": "SWE",
+        "where": "Austin, TX",
+        "country": "us",
+        "max_days_old": 30,
+        "fetched": 5,
+        "error": null
+      }
+    ],
+    "assumptions": [
+      "Assumption: Assumed the United States ('us') based on the location 'Texas'.",
+      "Assumption: Interpreted 'Software engineering' as Software Engineer role based on user answer.",
+      "Assumption: Set location to Austin, Texas, United States.",
+      "Attempt 0: fetched 205 postings; removed 30 duplicates and 16 with unrelated titles; 159 unique relevant postings so far."
+    ],
+    "errors": [],
+    "confidence_thresholds": "High: >= 30 supporting postings; Medium: 10-29; Low: < 10 (directional only). 30 is the usual minimum for a stable median/quartile estimate; below 10 a single employer can swing the result. An insight citing several facts takes the lowest of their confidences."
+  },
+  "sources": [
+    {
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "employer": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T12:05:45Z",
+      "salary": "USD 161,000-299,000",
+      "url": "https://www.adzuna.com/land/ad/5996272974"
+    },
+    {
+      "id": "5996272946",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "employer": "IBM",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T12:05:44Z",
+      "salary": "USD 131,000-245,000",
+      "url": "https://www.adzuna.com/land/ad/5996272946"
+    },
+    {
+      "id": "5975947797",
+      "title": "Software Engineer",
+      "employer": "Jobot",
+      "location": "Austin, Travis County",
+      "created": "2026-11-23T03:56:45Z",
+      "salary": "USD 120,000-150,000",
+      "url": "https://www.adzuna.com/land/ad/5975947797"
+    },
+    {
+      "id": "5977900144",
+      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+      "employer": "DataAnnotation",
+      "location": "Austin, Travis County",
+      "created": "2026-11-25T01:04:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5977900144"
+    },
+    {
+      "id": "5994772344",
+      "title": "Architect Software Engineer",
+      "employer": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-08T11:16:01Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5994772344"
+    },
+    {
+      "id": "5996233668",
+      "title": "Staff Software Engineer",
+      "employer": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-09T11:10:59Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5996233668"
+    },
+    {
+      "id": "5994422570",
+      "title": "Principal Software Engineer",
+      "employer": "Jobot",
+      "location": "Austin, Travis County",
+      "created": "2026-12-08T05:28:05Z",
+      "salary": "USD 175,000-225,000",
+      "url": "https://www.adzuna.com/land/ad/5994422570"
+    },
+    {
+      "id": "5996234281",
+      "title": "Java Software Engineer",
+      "employer": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-09T11:11:24Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5996234281"
+    },
+    {
+      "id": "5994772126",
+      "title": "Senior Staff Software Engineer",
+      "employer": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-08T11:15:53Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5994772126"
+    },
+    {
+      "id": "5988225894",
+      "title": "Senior Software Engineer, Orchestration",
+      "employer": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-03T11:05:44Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5988225894"
+    },
+    {
+      "id": "5989975507",
+      "title": "Wireless Software Engineer",
+      "employer": "Congensys Corp.",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-04T15:16:59Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5989975507"
+    },
+    {
+      "id": "5993735106",
+      "title": "Wireless Software Engineer",
+      "employer": "SIGNin Solutions Inc.",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T17:30:41Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993735106"
+    },
+    {
+      "id": "5989978241",
+      "title": "Wireless Software Engineer",
+      "employer": "Rapsys Technologies",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-04T15:18:07Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5989978241"
+    },
+    {
+      "id": "5989973342",
+      "title": "Principal Platform Software Engineer",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-04T15:16:09Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5989973342"
+    },
+    {
+      "id": "5993502432",
+      "title": "Principal Software Engineer - Search Infra",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:24Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502432"
+    },
+    {
+      "id": "5983861164",
+      "title": "Senior Principal Software Engineer, Ruby",
+      "employer": "Procore",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-30T22:48:25Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5983861164"
+    },
+    {
+      "id": "5983862005",
+      "title": "Senior Software Engineer, AI Platform",
+      "employer": "Procore",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-30T22:49:39Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5983862005"
+    },
+    {
+      "id": "5993502929",
+      "title": "Principal Software Engineer - Vector Search",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502929"
+    },
+    {
+      "id": "5983861431",
+      "title": "Principal Software Engineer - Infrastructure Platform",
+      "employer": "Procore",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-30T22:48:48Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5983861431"
+    },
+    {
+      "id": "5993502952",
+      "title": "Senior Software Engineer - Performance Tuning",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:41Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502952"
+    },
+    {
+      "id": "5993502930",
+      "title": "Principal Software Engineer - Performance Tuning",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502930"
+    },
+    {
+      "id": "5993502129",
+      "title": "Principal Software Engineer - Storage Engine",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:08:42Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502129"
+    },
+    {
+      "id": "5993502878",
+      "title": "Senior Software Engineer - Vector Search",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502878"
+    },
+    {
+      "id": "5988076392",
+      "title": "C++ Software Engineer- Global Market Maker",
+      "employer": "Oxford Knight",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-03T08:30:41Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5988076392"
+    },
+    {
+      "id": "5998555187",
+      "title": "Senior Integration Software Engineer",
+      "employer": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-10T17:42:35Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5998555187"
+    },
+    {
+      "id": "5993502239",
+      "title": "Senior Software Engineer II, Cloud Security",
+      "employer": "Qualia",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:01Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502239"
+    },
+    {
+      "id": "6000390924",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-11T19:42:19Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/6000390924"
+    },
+    {
+      "id": "5991300544",
+      "title": "Senior Software Engineer – Java & API Security",
+      "employer": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-05T11:12:35Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5991300544"
+    },
+    {
+      "id": "5990067081",
+      "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-04T19:13:37Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5990067081"
+    },
+    {
+      "id": "5993502454",
+      "title": "Senior Software Engineer - Query Engine, Database Internals",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:24Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502454"
+    },
+    {
+      "id": "5993502328",
+      "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:03Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502328"
+    },
+    {
+      "id": "5993502250",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:01Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502250"
+    },
+    {
+      "id": "5993502921",
+      "title": "Principal Software Engineer I - Platform Billing Core",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502921"
+    },
+    {
+      "id": "5993502915",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502915"
+    },
+    {
+      "id": "5989972318",
+      "title": "Full Stack Software Engineer - AI @ Austin, TX",
+      "employer": "VBEST Software Inc",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-04T15:15:45Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5989972318"
+    },
+    {
+      "id": "5998545109",
+      "title": "Senior Software Engineer - Java, Google Cloud Platform",
+      "employer": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-10T17:39:01Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5998545109"
+    },
+    {
+      "id": "5993502319",
+      "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
+      "employer": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-07T11:09:02Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5993502319"
+    },
+    {
+      "id": "5980531765",
+      "title": "Software Engineer",
+      "employer": "webAI",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T04:02:14Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5980531765"
+    },
+    {
+      "id": "5999307225",
+      "title": "Software Engineer",
+      "employer": "Emerson",
+      "location": "Balcones, Travis County",
+      "created": "2026-12-11T04:33:18Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999307225"
+    },
+    {
+      "id": "5966895741",
+      "title": "Software Engineer",
+      "employer": "Sustainment",
+      "location": "Austin, Travis County",
+      "created": "2026-11-15T08:44:28Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5966895741"
+    },
+    {
+      "id": "5998097841",
+      "title": "Software Engineer",
+      "employer": "Emerson",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:45:12Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998097841"
+    },
+    {
+      "id": "5991316867",
+      "title": "Software Engineer",
+      "employer": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-05T11:39:37Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5991316867"
+    },
+    {
+      "id": "5968756436",
+      "title": "Software Engineer",
+      "employer": "Legible Policy",
+      "location": "Austin, Travis County",
+      "created": "2026-11-17T02:09:30Z",
+      "salary": "USD 125,000-175,000",
+      "url": "https://www.adzuna.com/details/5968756436"
+    },
+    {
+      "id": "5992379691",
+      "title": "Software Engineer",
+      "employer": "Wert Group",
+      "location": "Austin, Travis County",
+      "created": "2026-12-06T08:17:20Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5992379691"
+    },
+    {
+      "id": "5992379177",
+      "title": "Software Engineer",
+      "employer": "Craftbridge Digital",
+      "location": "Balcones, Travis County",
+      "created": "2026-12-06T08:17:16Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5992379177"
+    },
+    {
+      "id": "5981041302",
+      "title": "Software Engineer",
+      "employer": "SolarWinds",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T14:19:59Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981041302"
+    },
+    {
+      "id": "5990880841",
+      "title": "Software Engineer",
+      "employer": "Q2 Software",
+      "location": "Austin, Travis County",
+      "created": "2026-12-05T03:49:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5990880841"
+    },
+    {
+      "id": "5978737827",
+      "title": "Senior Software Engineer",
+      "employer": "Renesas Electronics",
+      "location": "Austin, Travis County",
+      "created": "2026-11-25T13:22:23Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5978737827"
+    },
+    {
+      "id": "6001194900",
+      "title": "Principal Software Engineer",
+      "employer": "Care.com",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T07:56:39Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6001194900"
+    },
+    {
+      "id": "5969760563",
+      "title": "Embedded Software Engineer",
+      "employer": "Rise Technical Recruitment",
+      "location": "Austin, Travis County",
+      "created": "2026-11-17T23:10:50Z",
+      "salary": "USD 150,000-200,000",
+      "url": "https://www.adzuna.com/details/5969760563"
+    },
+    {
+      "id": "5980479700",
+      "title": "Staff Software Engineer",
+      "employer": "Trend Micro",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T02:29:11Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5980479700"
+    },
+    {
+      "id": "5995633171",
+      "title": "Sr. Software Engineer",
+      "employer": "Care.com",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T01:31:33Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5995633171"
+    },
+    {
+      "id": "6002542882",
+      "title": "Associate Software Engineer",
+      "employer": "Fortive",
+      "location": "Balcones, Travis County",
+      "created": "2026-12-13T08:15:34Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6002542882"
+    },
+    {
+      "id": "5997015107",
+      "title": "Backend Software Engineer",
+      "employer": "Self Financial",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T01:17:09Z",
+      "salary": "USD 155,000-180,000",
+      "url": "https://www.adzuna.com/details/5997015107"
+    },
+    {
+      "id": "5989355920",
+      "title": "Staff Software Engineer",
+      "employer": "Procore Technologies",
+      "location": "Austin, Travis County",
+      "created": "2026-12-04T04:09:22Z",
+      "salary": "USD 168,560-231,770",
+      "url": "https://www.adzuna.com/details/5989355920"
+    },
+    {
+      "id": "5986462885",
+      "title": "Software Engineer Manager",
+      "employer": "CBRE",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-02T11:37:48Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5986462885"
+    },
+    {
+      "id": "5991231302",
+      "title": "Software Engineering Manager",
+      "employer": "Vectra",
+      "location": "Austin, Travis County",
+      "created": "2026-12-05T09:23:43Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5991231302"
+    },
+    {
+      "id": "5969231065",
+      "title": "Networking Software Engineer",
+      "employer": "Insight Global",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-17T11:43:23Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5969231065"
+    },
+    {
+      "id": "5998967840",
+      "title": "Senior Software Engineer",
+      "employer": "Ivanti",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T23:21:48Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998967840"
+    },
+    {
+      "id": "6001439415",
+      "title": "Associate Software Engineer",
+      "employer": "Fortive Corporation",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-12T11:47:20Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6001439415"
+    },
+    {
+      "id": "5989784350",
+      "title": "Software Engineer Analyst",
+      "employer": "CBRE",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-04T11:38:28Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989784350"
+    },
+    {
+      "id": "5982311045",
+      "title": "Junior Software Engineer",
+      "employer": "Modern Intelligence",
+      "location": "Austin, Travis County",
+      "created": "2026-11-28T23:17:34Z",
+      "salary": "USD 100,000-120,000",
+      "url": "https://www.adzuna.com/details/5982311045"
+    },
+    {
+      "id": "5989792211",
+      "title": "Manager Software Engineering",
+      "employer": "DXC Technology",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-04T11:43:54Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989792211"
+    },
+    {
+      "id": "5999915980",
+      "title": "Director, Software Engineering",
+      "employer": "Evolent",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-11T11:49:46Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999915980"
+    },
+    {
+      "id": "5971788515",
+      "title": "Sr Software Engineer",
+      "employer": "eBay",
+      "location": "Austin, Travis County",
+      "created": "2026-11-19T10:09:26Z",
+      "salary": "USD 118,800-205,600",
+      "url": "https://www.adzuna.com/land/ad/5971788515"
+    },
+    {
+      "id": "5992263036",
+      "title": "Senior Software Engineer",
+      "employer": "Partner Engineering and Science",
+      "location": "Sprinkle, Travis County",
+      "created": "2026-12-06T06:26:02Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5992263036"
+    },
+    {
+      "id": "5999600918",
+      "title": "Staff Software Engineer",
+      "employer": "Esper",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T07:36:29Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999600918"
+    },
+    {
+      "id": "5988241029",
+      "title": "Senior Software Engineer",
+      "employer": "WGI",
+      "location": "Sprinkle, Travis County",
+      "created": "2026-12-03T11:10:56Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5988241029"
+    },
+    {
+      "id": "5998267184",
+      "title": "Senior Software Engineer",
+      "employer": "Oracle Corporation",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T14:32:21Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998267184"
+    },
+    {
+      "id": "5995877269",
+      "title": "Staff Software Engineer",
+      "employer": "Q2 Software",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T06:47:42Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5995877269"
+    },
+    {
+      "id": "5998107538",
+      "title": "Dir Software Engineering",
+      "employer": "The Hertz Corporation",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:47:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998107538"
+    },
+    {
+      "id": "5997229136",
+      "title": "Software Engineer II",
+      "employer": "American Express",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T03:45:26Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5997229136"
+    },
+    {
+      "id": "5999249390",
+      "title": "Software Engineer - SDET",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T03:19:48Z",
+      "salary": "USD 86,500-134,400",
+      "url": "https://www.adzuna.com/details/5999249390"
+    },
+    {
+      "id": "5996259291",
+      "title": "Principal Software Engineer",
+      "employer": "Lumen",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-09T11:49:23Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5996259291"
+    },
+    {
+      "id": "5990606140",
+      "title": "Senior Software Engineer",
+      "employer": "Emerson",
+      "location": "Balcones, Travis County",
+      "created": "2026-12-05T01:06:55Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5990606140"
+    },
+    {
+      "id": "5982462299",
+      "title": "Staff Software Engineer",
+      "employer": "Western Union",
+      "location": "Austin, Travis County",
+      "created": "2026-11-29T02:50:07Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5982462299"
+    },
+    {
+      "id": "6001430944",
+      "title": "Sr. Software Engineer",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-12T11:41:40Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6001430944"
+    },
+    {
+      "id": "5974777505",
+      "title": "Software Engineer 3",
+      "employer": "Truecar",
+      "location": "Austin, Travis County",
+      "created": "2026-11-22T01:51:25Z",
+      "salary": "USD 106,000-141,000",
+      "url": "https://www.adzuna.com/details/5974777505"
+    },
+    {
+      "id": "6002285511",
+      "title": "Software Engineer, Infrastructure",
+      "employer": "Neuralink",
+      "location": "Austin, Travis County",
+      "created": "2026-12-13T04:05:50Z",
+      "salary": "USD 138,000-200,000",
+      "url": "https://www.adzuna.com/details/6002285511"
+    },
+    {
+      "id": "5992552089",
+      "title": "Software Engineer Manager",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-06T11:41:26Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5992552089"
+    },
+    {
+      "id": "6002289403",
+      "title": "Manager, Software Engineering",
+      "employer": "Jeppesen ForeFlight Careers",
+      "location": "Austin, Travis County",
+      "created": "2026-12-13T04:38:20Z",
+      "salary": "USD 163,000-200,000",
+      "url": "https://www.adzuna.com/details/6002289403"
+    },
+    {
+      "id": "5994790859",
+      "title": "Sr Software Engineer",
+      "employer": "Evolent",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-08T11:43:59Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5994790859"
+    },
+    {
+      "id": "5989036678",
+      "title": "Product Software Engineer",
+      "employer": "Atmosphere TV",
+      "location": "Travis Heights, Travis County",
+      "created": "2026-12-03T23:24:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989036678"
+    },
+    {
+      "id": "5996986727",
+      "title": "Manager, Software Engineering",
+      "employer": "Q2 Software",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T00:06:58Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5996986727"
+    },
+    {
+      "id": "5977329165",
+      "title": "Software Engineer 4",
+      "employer": "M. C. Dean",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-24T11:52:03Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5977329165"
+    },
+    {
+      "id": "5991317895",
+      "title": "Java Software Engineer",
+      "employer": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-05T11:40:18Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5991317895"
+    },
+    {
+      "id": "5973842064",
+      "title": "Senior Software Engineer",
+      "employer": "GM",
+      "location": "Austin, Travis County",
+      "created": "2026-11-21T03:04:52Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5973842064"
+    },
+    {
+      "id": "5967573444",
+      "title": "Sr Software Engineer",
+      "employer": "CDK Global",
+      "location": "Austin, Travis County",
+      "created": "2026-11-16T02:55:54Z",
+      "salary": "USD 120,000-150,000",
+      "url": "https://www.adzuna.com/details/5967573444"
+    },
+    {
+      "id": "5995404997",
+      "title": "Sr Software Engineer",
+      "employer": "CDK",
+      "location": "Austin, Travis County",
+      "created": "2026-12-08T23:14:38Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5995404997"
+    },
+    {
+      "id": "5989792810",
+      "title": "Senior Software Engineer",
+      "employer": "Emerson",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-04T11:44:14Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989792810"
+    },
+    {
+      "id": "5972747551",
+      "title": "Staff Software Engineer",
+      "employer": "QuoteWell",
+      "location": "Austin, Travis County",
+      "created": "2026-11-20T05:50:26Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5972747551"
+    },
+    {
+      "id": "5981042458",
+      "title": "Software Engineer I",
+      "employer": "Planview",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T14:21:21Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981042458"
+    },
+    {
+      "id": "6000995570",
+      "title": "Staff Software Engineer",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T05:27:52Z",
+      "salary": "USD 134,500-214,700",
+      "url": "https://www.adzuna.com/details/6000995570"
+    },
+    {
+      "id": "5994794325",
+      "title": "Software Engineer II",
+      "employer": "Indeed",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-08T11:46:28Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5994794325"
+    },
+    {
+      "id": "5998111919",
+      "title": "Senior Software Engineer",
+      "employer": "Indeed",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:48:14Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998111919"
+    },
+    {
+      "id": "5978625867",
+      "title": "Leader, Software Engineering",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-25T11:40:41Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5978625867"
+    },
+    {
+      "id": "5979138571",
+      "title": "Software Engineer L2",
+      "employer": "Curative HR",
+      "location": "Austin, Travis County",
+      "created": "2026-11-26T01:10:26Z",
+      "salary": "USD 217,500",
+      "url": "https://www.adzuna.com/details/5979138571"
+    },
+    {
+      "id": "5981040170",
+      "title": "Security Software Engineer",
+      "employer": "Experis",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T14:19:16Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981040170"
+    },
+    {
+      "id": "6000390895",
+      "title": "Software Developer 3",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-11T19:42:17Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/6000390895"
+    },
+    {
+      "id": "6000390937",
+      "title": "Software Developer 2",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-11T19:42:19Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/6000390937"
+    },
+    {
+      "id": "5998727977",
+      "title": "Senior Software Developer",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-10T19:39:59Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5998727977"
+    },
+    {
+      "id": "5970617214",
+      "title": "Wireless Software Developer",
+      "employer": "Cinntra Inc",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-18T12:24:45Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5970617214"
+    },
+    {
+      "id": "6003097843",
+      "title": "Contract Senior .NET Software Developer",
+      "employer": "Simplex",
+      "location": "Austin, Travis County",
+      "created": "2026-12-13T22:52:21Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/6003097843"
+    },
+    {
+      "id": "5994772061",
+      "title": "Senior Manager, Software Development & Engineering Lead (PL)",
+      "employer": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-08T11:15:53Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5994772061"
+    },
+    {
+      "id": "5978996928",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "employer": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-25T22:25:02Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5978996928"
+    },
+    {
+      "id": "5974703648",
+      "title": "Software Developer",
+      "employer": "Goodwill Industries of Central Texas",
+      "location": "Dessau, Travis County",
+      "created": "2026-11-22T00:59:37Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5974703648"
+    },
+    {
+      "id": "5989598975",
+      "title": "Software Developer",
+      "employer": "Craftbridge Digital",
+      "location": "Balcones, Travis County",
+      "created": "2026-12-04T08:15:15Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989598975"
+    },
+    {
+      "id": "5998729150",
+      "title": "Senior VoIP Software Developer / Real-Time Communications Engineer",
+      "employer": "Systems Integration Solutions, Inc.",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-12-10T19:42:27Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5998729150"
+    },
+    {
+      "id": "5996877486",
+      "title": "Software Developer 2",
+      "employer": "My3Tech",
+      "location": "Dessau, Travis County",
+      "created": "2026-12-09T23:11:29Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5996877486"
+    },
+    {
+      "id": "5981891270",
+      "title": "Jr Software Developer",
+      "employer": "webAI",
+      "location": "Austin, Travis County",
+      "created": "2026-11-28T10:39:39Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5981891270"
+    },
+    {
+      "id": "6000949844",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T04:42:47Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6000949844"
+    },
+    {
+      "id": "6001012042",
+      "title": "Software Developer 3",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T05:35:34Z",
+      "salary": "USD 96,500-209,500",
+      "url": "https://www.adzuna.com/details/6001012042"
+    },
+    {
+      "id": "5999928568",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-11T11:53:36Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999928568"
+    },
+    {
+      "id": "5999928581",
+      "title": "Software Developer 3",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-11T11:53:37Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999928581"
+    },
+    {
+      "id": "5997432173",
+      "title": "Senior Software Developer",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "created": "2026-12-10T05:52:04Z",
+      "salary": "USD 79,800-178,100",
+      "url": "https://www.adzuna.com/details/5997432173"
+    },
+    {
+      "id": "5998116810",
+      "title": "Senior Software Developer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:51:06Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998116810"
+    },
+    {
+      "id": "5999230667",
+      "title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+      "employer": "NewtonX",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T03:07:14Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5999230667"
+    },
+    {
+      "id": "5977328600",
+      "title": "Software Developer - Mid-Level",
+      "employer": "ManpowerGroup",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-24T11:51:39Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5977328600"
+    },
+    {
+      "id": "5977334779",
+      "title": "Senior Manager, Software Development",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-24T11:55:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5977334779"
+    },
+    {
+      "id": "5990582725",
+      "title": "Strategic Software Development Engineer",
+      "employer": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "created": "2026-12-05T00:28:30Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5990582725"
+    },
+    {
+      "id": "5975255766",
+      "title": "Principal Software Development Engineer",
+      "employer": "Lumen",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-22T11:57:05Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5975255766"
+    },
+    {
+      "id": "5988282721",
+      "title": "Principal Software Development Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-03T11:48:52Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5988282721"
+    },
+    {
+      "id": "5971350147",
+      "title": "Senior .Net Software Developer",
+      "employer": "Raag Solutions",
+      "location": "Austin, Travis County",
+      "created": "2026-11-19T03:15:22Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5971350147"
+    },
+    {
+      "id": "5998078449",
+      "title": "Staff Software Development Engineer",
+      "employer": "CVS Health",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:42:28Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998078449"
+    },
+    {
+      "id": "5969669082",
+      "title": "Engineer, Software - Graduate Development Program",
+      "employer": "Celestica International LP",
+      "location": "Bee Cave, Travis County",
+      "created": "2026-11-17T22:05:12Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/land/ad/5969669082"
+    },
+    {
+      "id": "5971557628",
+      "title": "Software Development Engineer, Workshop Studio",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-11-19T06:44:24Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5971557628"
+    },
+    {
+      "id": "6001190820",
+      "title": "Software Development Engineer, Workshop Studio",
+      "employer": "Workshop Studio ",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T07:55:59Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/6001190820"
+    },
+    {
+      "id": "5991065174",
+      "title": "Autonomy Software Engineer – Software Development",
+      "employer": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "created": "2026-12-05T07:41:24Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5991065174"
+    },
+    {
+      "id": "5998074900",
+      "title": "Senior Manager, Software Development & Engineering",
+      "employer": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-10T11:41:53Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5998074900"
+    },
+    {
+      "id": "5971432942",
+      "title": "Software Development Engineer, ROBOTICS - 2027",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-11-19T04:10:15Z",
+      "salary": "USD 122,700",
+      "url": "https://www.adzuna.com/land/ad/5971432942"
+    },
+    {
+      "id": "5981040699",
+      "title": "Senior Principal Software Developer - IC5",
+      "employer": "Oracle Corporation",
+      "location": "Austin, Travis County",
+      "created": "2026-11-27T14:19:30Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981040699"
+    },
+    {
+      "id": "5981934469",
+      "title": "Software Developer (Data Ingestion) Authmind",
+      "employer": "IBM",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-28T11:54:44Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981934469"
+    },
+    {
+      "id": "6001209512",
+      "title": "Senior Audio Software Development Engineer",
+      "employer": "HP",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T08:05:07Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6001209512"
+    },
+    {
+      "id": "5999028462",
+      "title": "Remote Software Developer ($200/hr)",
+      "employer": "Turing",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T00:39:54Z",
+      "salary": "USD 416,000-624,000",
+      "url": "https://www.adzuna.com/details/5999028462"
+    },
+    {
+      "id": "5973565856",
+      "title": "Software Development Engineer - Silicon Development Infrastructure",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-11-21T00:11:41Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5973565856"
+    },
+    {
+      "id": "5992220861",
+      "title": "Software Development Engineer II, System Health",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-06T05:17:45Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5992220861"
+    },
+    {
+      "id": "6000935031",
+      "title": "Sr. Software Development Engineer, Agentic AI",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T03:50:27Z",
+      "salary": "USD 168,100-227,400",
+      "url": "https://www.adzuna.com/land/ad/6000935031"
+    },
+    {
+      "id": "5992068209",
+      "title": "Software Development Engineer, Flex Offer Journey",
+      "employer": "Amazon Flex",
+      "location": "Austin, Travis County",
+      "created": "2026-12-06T01:40:43Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5992068209"
+    },
+    {
+      "id": "5994797181",
+      "title": "Senior Software Developer - Healthcare Education Platform",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-08T11:48:55Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5994797181"
+    },
+    {
+      "id": "5988264055",
+      "title": "Full Stack Software Developer - Java & .NET",
+      "employer": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-03T11:39:30Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5988264055"
+    },
+    {
+      "id": "5981934492",
+      "title": "Senior Software Developer (Data Ingestion) Authmind",
+      "employer": "IBM",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-28T11:54:44Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5981934492"
+    },
+    {
+      "id": "5999248328",
+      "title": "Software Development Engineer- Product Reliability Engineering",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T03:19:37Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5999248328"
+    },
+    {
+      "id": "5989718421",
+      "title": "Full‑Stack Software Developer (FC-50024371)",
+      "employer": "Cirrus Logic",
+      "location": "Austin, Travis County",
+      "created": "2026-12-04T10:05:13Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5989718421"
+    },
+    {
+      "id": "5995877229",
+      "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T06:47:33Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5995877229"
+    },
+    {
+      "id": "5979860584",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "employer": "ManpowerGroup",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-26T11:49:34Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5979860584"
+    },
+    {
+      "id": "5978627720",
+      "title": "Lead Director Software Development Engineering Payment Integrity",
+      "employer": "CVS Health",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-25T11:42:35Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5978627720"
+    },
+    {
+      "id": "5979980897",
+      "title": "Software Development Engineer - Security, Enterprise Technology Services",
+      "employer": "Apple",
+      "location": "Austin, Travis County",
+      "created": "2026-11-26T14:20:43Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5979980897"
+    },
+    {
+      "id": "6002350218",
+      "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-13T05:27:38Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/6002350218"
+    },
+    {
+      "id": "5995879378",
+      "title": "Embedded Software Development Engineer II, AWS Hardware Engineering Services",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-09T06:53:28Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/5995879378"
+    },
+    {
+      "id": "6001303317",
+      "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "created": "2026-12-12T08:41:30Z",
+      "salary": "USD 143,700-194,400",
+      "url": "https://www.adzuna.com/land/ad/6001303317"
+    },
+    {
+      "id": "5965659009",
+      "title": "NPI Software / Hardware Test Development Engineer Manager",
+      "employer": "Jabil",
+      "location": "Austin, Travis County",
+      "created": "2026-11-14T06:11:31Z",
+      "salary": "USD 121,300-218,300",
+      "url": "https://www.adzuna.com/details/5965659009"
+    },
+    {
+      "id": "5992465993",
+      "title": "Advanced Development and Autonomy Software Engineer",
+      "employer": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "created": "2026-12-06T09:22:17Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5992465993"
+    },
+    {
+      "id": "5970527524",
+      "title": "Engineer, Software - Graduate Development Program",
+      "employer": "Celestica",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-18T11:39:39Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5970527524"
+    },
+    {
+      "id": "5977334831",
+      "title": "Senior Software Developer | Oracle Database Platform Engineering",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-24T11:55:14Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5977334831"
+    },
+    {
+      "id": "5994797191",
+      "title": "Senior Platform Software Engineer (OCI - Developer Platform)",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-08T11:48:55Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5994797191"
+    },
+    {
+      "id": "5971850917",
+      "title": "Software Engineer II - Full-stack Developer with Anthropic Experience",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-19T11:42:33Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5971850917"
+    },
+    {
+      "id": "6002709028",
+      "title": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-12-13T11:44:02Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/6002709028"
+    },
+    {
+      "id": "5975258392",
+      "title": "Senior Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "created": "2026-11-22T11:59:32Z",
+      "salary": null,
+      "url": "https://www.adzuna.com/details/5975258392"
+    },
+    {
+      "id": "5999247731",
+      "title": "Staff Software Engineer - SDET",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "created": "2026-12-11T03:19:30Z",
+      "salary": "USD 133,300-213,400",
+      "url": "https://www.adzuna.com/details/5999247731"
+    }
+  ]
+}

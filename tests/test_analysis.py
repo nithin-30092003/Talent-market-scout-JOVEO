@@ -18,6 +18,14 @@ def test_dedupe_by_id_then_by_content():
     assert removed == 2
 
 
+def test_employer_legal_suffixes_merged():
+    from services.data_cleaner import canonical_employer
+    assert canonical_employer("Oracle Corporation") == canonical_employer("Oracle") == "Oracle"
+    assert canonical_employer("Acme Pvt. Ltd.") == "Acme"
+    d = ma.demand_stats([P(id="1", employer="Oracle"), P(id="2", employer="Oracle Corporation")])
+    assert d["distinct_employers"] == 1
+
+
 def test_relevance_filter_drops_unrelated_titles():
     ps = [P(title="Senior Data Analyst"), P(title="Data Engineer"), P(title="Business Analyst")]
     kept, dropped = filter_relevant(ps, ["Data Analyst"])

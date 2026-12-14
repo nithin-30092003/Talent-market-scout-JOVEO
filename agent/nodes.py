@@ -134,7 +134,11 @@ def plan_search(state: AgentState) -> dict:
     plan_d["country_code"] = c["country_code"]          # the clarity step owns the country decision
     plan_d["title_variants"] = plan_d["title_variants"][:3]
     plan_d["broader_titles"] = plan_d["broader_titles"][:3]
-    return {"search_plan": plan_d, "errors": errors}
+    req = state["request"]
+    unfiltered = [f"{k.replace('_', ' ')} '{req[k]}'" for k in ("seniority", "work_mode") if req.get(k)]
+    notes = [f"Adzuna cannot filter by {' or '.join(unfiltered)}: the brief covers postings of all levels "
+             "and work modes; these preferences are noted for context only."] if unfiltered else []
+    return {"search_plan": plan_d, "errors": errors, "notes": notes}
 
 
 def _strategy(plan: dict, attempt: int) -> tuple[list[str], str | None, str]:

@@ -40,7 +40,10 @@ def main():
         print("\nThe agent needs more information:")
         answers = []
         for i, q in enumerate(questions):
-            ans = preset.pop(0).strip() if preset else input(f"  {i + 1}. {q}\n     > ")
+            if preset is None:
+                ans = input(f"  {i + 1}. {q}\n     > ")
+            else:  # non-interactive: use supplied answers, blank once they run out (agent then assumes)
+                ans = preset.pop(0).strip() if preset else ""
             if preset is not None:
                 print(f"  {i + 1}. {q}\n     > {ans}")
             answers.append(ans)

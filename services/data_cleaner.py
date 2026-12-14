@@ -14,6 +14,18 @@ def _stems(text: str | None) -> set[str]:
     return {w[:6] for w in _norm(text).split() if w not in _STOP and len(w) > 1}
 
 
+_LEGAL_SUFFIX = re.compile(r"\b(corporation|corp|incorporated|inc|llc|ltd|limited|plc|pvt|private|co|company|gmbh)\b\.?",
+                           re.IGNORECASE)
+
+
+def canonical_employer(name: str | None) -> str | None:
+    """'Oracle Corporation' and 'Oracle' are the same employer for counting purposes."""
+    if not name:
+        return None
+    cleaned = re.sub(r"[\s,.]+", " ", _LEGAL_SUFFIX.sub("", name)).strip()
+    return cleaned or name.strip()
+
+
 def dedupe(postings: list[dict]) -> tuple[list[dict], int]:
     """Remove duplicates. Returns (unique, n_removed).
 
@@ -25,7 +37,7 @@ def dedupe(postings: list[dict]) -> tuple[list[dict], int]:
     seen_ids, seen_keys, unique = set(), set(), []
     for p in postings:
         pid = p.get("id") or p.get("url")
-        content_key = (_norm(p.get("title")), _norm(p.get("employer")), _norm(p.get("location")))
+        content_key = (_norm(p.get("title")), _norm(canonical_employer(p.get("employer"))), _norm(p.get("location")))
         if (pid and pid in seen_ids) or content_key in seen_keys:
             continue
         if pid:
