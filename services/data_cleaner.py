@@ -1,0 +1,49 @@
+"""Deterministic cleaning: deduplication and title relevance. No LLM."""
+import re
+
+_STOP = {"and", "or", "of", "the", "a", "an", "in", "for", "to", "with", "level", "mid",
+         "senior", "junior", "sr", "jr", "lead", "i", "ii", "iii"}
+
+
+def _norm(text: str | None) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
+
+
+def _stems(text: str | None) -> set[str]:
+    """Crude stemming: first 6 chars, so developer/development and analyst/analysts match."""
+    return {w[:6] for w in _norm(text).split() if w not in _STOP and len(w) > 1}
+
+
+def dedupe(postings: list[dict]) -> tuple[list[dict], int]:
+    """Remove duplicates. Returns (unique, n_removed).
+
+    Pass 1: Adzuna job id (stable external id).
+    Pass 2: normalised (title, employer, location): catches the same job reposted
+            under a new id, or syndicated from several boards.
+    URL is a last-resort key when id is missing.
+    """
+    seen_ids, seen_keys, unique = set(), set(), []
+    for p in postings:
+        pid = p.get("id") or p.get("url")
+        content_key = (_norm(p.get("title")), _norm(p.get("employer")), _norm(p.get("location")))
+        if (pid and pid in seen_ids) or content_key in seen_keys:
+            continue
+        if pid:
+            seen_ids.add(pid)
+        if any(content_key):
+            seen_keys.add(content_key)
+        unique.append(p)
+    return unique, len(postings) - len(unique)
+
+
+def filter_relevant(postings: list[dict], titles: list[str]) -> tuple[list[dict], int]:
+    """Keep postings whose title contains every key word of at least one searched title.
+
+    Adzuna matches keywords anywhere in the ad, so 'data analyst' also returns
+    e.g. 'Data Engineer' ads that mention analysts. This removes that noise.
+    """
+    title_stems = [s for s in (_stems(t) for t in titles) if s]
+    if not title_stems:
+        return postings, 0
+    kept = [p for p in postings if any(ts <= _stems(p.get("title")) for ts in title_stems)]
+    return kept, len(postings) - len(kept)
